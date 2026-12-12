@@ -170,3 +170,52 @@ class OTPChallenge(models.Model):
     @property
     def is_expired(self):
         return timezone.now() >= self.expires_at
+
+
+class CompetitionResult(models.Model):
+
+    room = models.ForeignKey(
+        CompetitionRoom,
+        on_delete=models.CASCADE,
+        related_name='results'
+    )
+
+    participant = models.ForeignKey(
+        CompetitionParticipant,
+        on_delete=models.CASCADE,
+        related_name='results'
+    )
+
+    gross_wpm = models.FloatField(default=0)
+    net_wpm = models.FloatField(default=0)
+
+    accuracy = models.FloatField(default=0)
+
+    correct_chars = models.PositiveIntegerField(default=0)
+    incorrect_chars = models.PositiveIntegerField(default=0)
+    total_chars = models.PositiveIntegerField(default=0)
+
+    completion_time = models.FloatField(default=0)
+
+    rank = models.PositiveIntegerField(
+        null=True,
+        blank=True
+    )
+
+    submitted_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['room', 'participant'],
+                name='unique_competition_result'
+            )
+        ]
+
+        ordering = ['rank', '-net_wpm']
+
+    def __str__(self):
+        return (
+            f"{self.participant.participant_name} "
+            f"- Rank {self.rank}"
+        )    
