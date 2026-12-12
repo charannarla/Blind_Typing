@@ -89,3 +89,32 @@ class CompetitionParticipantSerializer(serializers.ModelSerializer):
             'joined_at',
             'is_active'
         ]
+
+from .models import CompetitionResult
+
+
+class CompetitionResultSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = CompetitionResult
+
+        fields = [
+            'id',
+            'room',
+            'participant',
+            'gross_wpm',
+            'net_wpm',
+            'accuracy',
+            'correct_chars',
+            'incorrect_chars',
+            'total_chars',
+            'completion_time',
+            'rank',
+            'submitted_at',
+        ]
+
+        read_only_fields = [
+            'id',
+            'rank',
+            'submitted_at',
+        ]
