@@ -10,6 +10,8 @@ from .serializers import CompetitionRoomSerializer
 from django.contrib.auth.hashers import check_password
 from django.db import IntegrityError
 from .models import CompetitionRoom, CompetitionParticipant
+from django.shortcuts import get_object_or_404
+from .models import CompetitionResult, CompetitionRoom, CompetitionParticipant
 
 
 @api_view(['POST'])
@@ -210,5 +212,80 @@ def get_room_participants(request, room_code):
             "participants": participant_data
         },
         status=status.HTTP_200_OK
+    )
+
+
+
+
+
+@api_view(['POST'])
+def submit_competition_result(request):
+
+    room_code = request.data.get('room_code', '').strip().upper()
+    participant_id = request.data.get('participant_id')
+
+    if not room_code or not participant_id:
+        return Response(
+            {"error": "Room code and participant ID are required."},
+            status=status.HTTP_400_BAD_REQUEST
+        )
+
+    room = get_object_or_404(
+        CompetitionRoom,
+        room_code=room_code
+    )
+
+    if room.status != 'in_progress':
+        return Response(
+            {"error": "Competition is not in progress."},
+            status=status.HTTP_400_BAD_REQUEST
+        )
+
+    participant = get_object_or_404(
+        CompetitionParticipant,
+        id=participant_id,
+        room=room,
+        is_active=True
+    )
+
+    if request.user.is_authenticated:
+        if participant.user_id != request.user.id:
+            return Response(
+                {"error": "You cannot submit another participant's result."},
+                status=status.HTTP_403_FORBIDDEN
+            )
+
+    data = request.data
+
+    try:
+        result = CompetitionResult.objects.create(
+            room=room,
+            participant=participant,
+            gross_wpm=data.get('gross_wpm', 0),
+            net_wpm=data.get('net_wpm', 0),
+            accuracy=data.get('accuracy', 0),
+            correct_chars=data.get('correct_chars', 0),
+            incorrect_chars=data.get('incorrect_chars', 0),
+            total_chars=data.get('total_chars', 0),
+            completion_time=data.get('completion_time', 0)
+        )
+
+    except Exception:
+        return Response(
+            {"error": "Unable to save result."},
+            status=status.HTTP_400_BAD_REQUEST
+        )
+
+    return Response(
+        {
+            "message": "Result submitted successfully.",
+            "result": {
+                "id": result.id,
+                "participant": participant.participant_name,
+                "net_wpm": result.net_wpm,
+                "accuracy": result.accuracy
+            }
+        },
+        status=status.HTTP_201_CREATED
     )
      
