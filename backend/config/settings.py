@@ -14,7 +14,11 @@ SECRET_KEY = os.getenv(
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1']
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    '192.168.200.96',
+]
 
 
 INSTALLED_APPS = [
@@ -120,6 +124,12 @@ EMAIL_TIMEOUT = 30
 # React frontend connection
 CORS_ALLOWED_ORIGINS = [
     'http://localhost:5173',
+    'http://192.168.200.96:5173',
+]
+
+CSRF_TRUSTED_ORIGINS = [
+    'http://localhost:5173',
+    'http://192.168.200.96:5173',
 ]
 
 

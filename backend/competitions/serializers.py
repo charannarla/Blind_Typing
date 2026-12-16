@@ -111,10 +111,15 @@ class CompetitionResultSerializer(serializers.ModelSerializer):
             'completion_time',
             'rank',
             'submitted_at',
+            'manual_errors',
+            'mistake_corrections',
         ]
 
         read_only_fields = [
             'id',
             'rank',
             'submitted_at',
+            'manual_errors',
+            'mistake_corrections',
+            
         ]

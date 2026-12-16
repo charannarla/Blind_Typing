@@ -1,0 +1,278 @@
+
+.how-page {
+  min-height: 100vh;
+  background: #070b14;
+  color: #e8eef8;
+  padding: 32px 5%;
+}
+
+.how-hero {
+  max-width: 1050px;
+  margin: 0 auto 45px;
+  padding: 55px 35px;
+  border: 1px solid #203550;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #10233b, #090f1d);
+}
+
+.how-eyebrow {
+  color: #58c8ff;
+  letter-spacing: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.how-hero h1 {
+  font-size: clamp(34px, 6vw, 60px);
+  margin: 18px 0;
+}
+
+.how-hero > p {
+  max-width: 650px;
+  color: #aab9ce;
+  line-height: 1.8;
+}
+
+.how-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.how-primary-btn,
+.how-secondary-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.how-primary-btn {
+  background: #38bdf8;
+  color: #06111e;
+}
+
+.how-secondary-btn {
+  border: 1px solid #42617f;
+  color: #dcecff;
+}
+
+.how-layout {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 35px;
+  align-items: start;
+}
+
+.how-sidebar {
+  position: sticky;
+  top: 20px;
+  padding: 20px;
+  border: 1px solid #203550;
+  border-radius: 14px;
+  background: #0c1422;
+}
+
+.how-sidebar h3 {
+  margin-top: 0;
+}
+
+.how-sidebar nav {
+  display: grid;
+  gap: 7px;
+}
+
+.how-sidebar a {
+  color: #a9bfd8;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.how-sidebar a:hover {
+  background: #172b42;
+  color: #58c8ff;
+}
+
+.how-content {
+  min-width: 0;
+}
+
+.how-section {
+  padding: 28px 0;
+  border-bottom: 1px solid #203047;
+  scroll-margin-top: 25px;
+}
+
+.how-section-number {
+  color: #58c8ff;
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.how-section h2 {
+  font-size: 27px;
+  margin: 8px 0 20px;
+}
+
+.how-section h3 {
+  margin-top: 25px;
+}
+
+.how-section p,
+.how-section li {
+  color: #b8c5d7;
+  line-height: 1.8;
+}
+
+.how-section li {
+  margin-bottom: 9px;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+.how-card,
+.formula-card,
+.how-example {
+  padding: 19px;
+  margin: 14px 0;
+  border: 1px solid #263e59;
+  border-radius: 12px;
+  background: #0c1625;
+}
+
+.how-card h3,
+.how-card h4,
+.formula-card h3,
+.how-example h4 {
+  margin-top: 0;
+  color: #eaf5ff;
+}
+
+.how-highlight {
+  padding: 20px;
+  margin: 20px 0;
+  border-left: 4px solid #38bdf8;
+  border-radius: 8px;
+  background: #10243a;
+}
+
+.how-highlight p {
+  margin-bottom: 0;
+}
+
+.how-score {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.how-score div {
+  flex: 1;
+  min-width: 130px;
+  padding: 20px;
+  border: 1px solid #29435e;
+  border-radius: 12px;
+  background: #0c1625;
+}
+
+.how-score strong {
+  display: block;
+  font-size: 34px;
+  color: #58c8ff;
+}
+
+.how-score span {
+  color: #b8c5d7;
+}
+
+.formula-card code,
+.how-example code {
+  display: block;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 7px;
+  background: #050a12;
+  color: #75d5ff;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.how-table-wrap {
+  overflow-x: auto;
+}
+
+.how-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+}
+
+.how-table-wrap th,
+.how-table-wrap td {
+  padding: 12px;
+  border: 1px solid #294057;
+  text-align: left;
+}
+
+.how-table-wrap th {
+  color: #69d1ff;
+  background: #10243a;
+}
+
+.how-table-wrap td {
+  color: #c4d1e0;
+}
+
+.how-note {
+  padding: 14px;
+  background: #172235;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.how-content details {
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #294057;
+  border-radius: 9px;
+  background: #0c1625;
+}
+
+.how-content summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.how-footer {
+  padding: 35px 0;
+}
+
+@media (max-width: 800px) {
+  .how-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .how-sidebar {
+    position: static;
+  }
+
+  .how-sidebar nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .how-hero {
+    padding: 35px 22px;
+  }
+}

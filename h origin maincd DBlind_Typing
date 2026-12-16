@@ -1,0 +1,72 @@
+backend/competitions/models.py:50: trailing whitespace.
+[32m+[m[41m     [m
+backend/competitions/models.py:105: trailing whitespace.
+[32m+[m[41m    [m
+backend/competitions/serializers.py:124: trailing whitespace.
+[32m+[m[41m            [m
+backend/competitions/tests.py:18: trailing whitespace.
+[32m+[m[41m    [m
+backend/competitions/tests.py:355: trailing whitespace.
+[32m+[m[41m        [m
+backend/competitions/tests.py:356: trailing whitespace.
+[32m+[m[41m    [m
+backend/competitions/views.py:404: trailing whitespace.
+[32m+[m[41m      [m
+frontend/src/Home.jsx:26: trailing whitespace.
+[32m+[m[41m         [m
+frontend/src/pages/CreateOfficialCompetition.jsx:49: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/pages/CreateOfficialCompetition.jsx:191: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/pages/CreateOfficialCompetition.jsx:376: trailing whitespace.
+[32m+[m[32m        : 'Individual Start'}     {/*start without modify by user*/}[m[41m [m
+frontend/src/pages/CreateOfficialCompetition.jsx:386: trailing whitespace.
+[32m+[m[41m                [m
+frontend/src/pages/HowToPlay.jsx:164: trailing whitespace.
+[32m+[m[41m          [m
+frontend/src/pages/OfficialCompetition.jsx:12: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/pages/OfficialCompetition.jsx:59: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/PracticeRoom.jsx:169: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/PracticeRoom.jsx:322: trailing whitespace.
+[32m+[m[41m      [m
+frontend/src/pages/Profile.css:155: new blank line at EOF.
+frontend/src/pages/Register.jsx:32: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.css:130: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.css:138: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/pages/TypingCompetition.jsx:13: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.jsx:33: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.jsx:160: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.jsx:361: trailing whitespace.
+[32m+[m[41m   [m
+frontend/src/pages/TypingCompetition.jsx:363: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/pages/TypingCompetition.jsx:376: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.jsx:380: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/pages/TypingCompetition.jsx:451: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/pages/TypingCompetition.jsx:602: trailing whitespace.
+[32m+[m[41m          [m
+frontend/src/pages/TypingCompetition.jsx:636: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/pages/TypingCompetition.jsx:743: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/pages/TypingCompetition.jsx:745: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/pages/TypingCompetition.jsx:775: trailing whitespace.
+[32m+[m[41m            [m
+frontend/src/pages/TypingCompetition.jsx:783: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/pages/TypingCompetition.jsx:807: trailing whitespace.
+[32m+[m[41m     [m
+frontend/src/pages/TypingCompetition.jsx:946: new blank line at EOF.

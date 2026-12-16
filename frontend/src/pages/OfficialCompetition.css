@@ -1,0 +1,133 @@
+
+/* OFFICIAL COMPETITION PAGE */
+
+.official-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #080f1d;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.official-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 42px;
+  background: #111c2e;
+  border: 1px solid #263449;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+}
+
+.official-heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.official-heading span {
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.official-heading h1 {
+  font-size: 29px;
+  margin: 14px 0;
+  color: #ffffff;
+}
+
+.official-heading p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.official-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.official-form label {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.official-form input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #334155;
+  border-radius: 9px;
+  background: #0b1424;
+  color: white;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+.official-form input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12);
+}
+
+.official-submit {
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #0284c7;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.official-submit:hover:not(:disabled) {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+.official-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.official-note {
+  margin-top: 25px;
+  padding: 15px;
+  background: #0b1424;
+  border: 1px solid #263449;
+  border-radius: 9px;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.official-back {
+  display: inline-block;
+  margin-top: 25px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.official-back:hover {
+  color: #7dd3fc;
+}
+
+@media (max-width: 550px) {
+  .official-card {
+    padding: 25px 20px;
+  }
+
+  .official-heading h1 {
+    font-size: 24px;
+  }
+}

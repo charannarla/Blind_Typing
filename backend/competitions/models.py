@@ -23,6 +23,13 @@ def generate_room_code():
 
 
 class CompetitionRoom(models.Model):
+    conductor = models.ForeignKey(
+        'auth.User',
+        on_delete=models.PROTECT,
+        related_name='official_competitions',
+        null=True,
+        blank=True
+     )
 
     START_MODE_CHOICES = [
         ('together', 'Together'),
@@ -40,7 +47,7 @@ class CompetitionRoom(models.Model):
         unique=True,
         default=generate_room_code
     )
-
+     
     room_name = models.CharField(max_length=100)
 
     host_name = models.CharField(max_length=50)
@@ -49,6 +56,7 @@ class CompetitionRoom(models.Model):
         max_length=128,
         blank=True
     )
+    started_at = models.DateTimeField(null=True, blank=True)
 
     passage = models.TextField()
 
@@ -93,6 +101,8 @@ class CompetitionParticipant(models.Model):
 
     is_host = models.BooleanField(default=False)
 
+    started_at = models.DateTimeField(null=True, blank=True)
+    
     joined_at = models.DateTimeField(auto_now_add=True)
 
     is_active = models.BooleanField(default=True)
@@ -194,8 +204,25 @@ class CompetitionResult(models.Model):
     correct_chars = models.PositiveIntegerField(default=0)
     incorrect_chars = models.PositiveIntegerField(default=0)
     total_chars = models.PositiveIntegerField(default=0)
+    manual_errors = models.PositiveIntegerField(default=0)
+    mistake_corrections = models.PositiveIntegerField(default=0)
 
     completion_time = models.FloatField(default=0)
+    is_completed = models.BooleanField(default=False)
+
+    speed_decision = models.CharField(
+        max_length=20,
+        choices=[
+            ('pending', 'Pending'),
+            ('approved', 'Approved'),
+            ('disqualified', 'Disqualified'),
+        ],
+        default='pending'
+    )
+
+    speed_points = models.FloatField(default=0)
+
+    final_score = models.FloatField(default=0)
 
     rank = models.PositiveIntegerField(
         null=True,
